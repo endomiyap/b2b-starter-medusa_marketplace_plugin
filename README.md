@@ -1,3 +1,9 @@
+## 環境
+
+https://github.com/medusajs/b2b-starter-medusa
+https://github.com/Tech-Labi/medusa-marketplace-plugin
+
+
 <h1 align="center">
   <a href="http://www.amitmerchant.com/electron-markdownify"><img src="https://github.com/user-attachments/assets/38ba3a7b-e07b-4117-8187-7b171eae3769" alt="B2B Commerce Starter" width="80" height="80"></a>
   <br>
@@ -31,14 +37,13 @@
 
 ## Table
 
-- [Prerequisites](#prerequisites)
-- [Overview](#overview)
-  - [Features](#features)
-  - [Demo](#demo)
-- [Quickstart](#quickstart)
 - [Update](#update)
+  - [Update packages](#update-packages)
+  - [Run migrations](#run-migrations)
 - [Resources](#resources)
-- [Contributors](#contributors)
+      - [Learn more about Medusa](#learn-more-about-medusa)
+      - [Learn more about Next.js](#learn-more-about-nextjs)
+  - [Contributors](#contributors)
 
 &nbsp;
 
